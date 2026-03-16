@@ -1,0 +1,103 @@
+/* Minimal clean UI */
+
+body, .stMarkdown, .stTextInput, .stSelectbox, .stButton {
+    font-family: "Inter", sans-serif;
+}
+
+h1 {
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: #111;
+}
+
+.subtitle {
+    font-size: 0.95rem;
+    color: #777;
+    margin-top: -12px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+/* .post-card {
+    background: bl;
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 18px;
+    line-height: 1.6;
+    font-size: 1.04rem;
+    color: #222;
+} */
+
+.stButton>button {
+    background: #242b49;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 14px;
+    border: none;
+    font-size: 0.95rem;
+}
+
+.stButton>button:hover {
+    background: #333;
+}
+
+.stSelectbox>div>div {
+    border-radius: 8px !important;
+}
+.st-emotion-cache-7czcpc > img {
+    border-radius: 3rem;
+}
+/* Page background like LinkedIn feed */
+/* .main {
+    background: #f3f2ef;
+    padding: 45px 0;
+} */
+.interaction-bar {
+    border-top: 1px solid #e5e5e5;
+    margin-top: 10px;
+    padding-top: 8px;
+    display: flex;
+    gap: 18px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+
+.feed-container {
+    max-width: 610px;
+    margin: 0 auto;
+}
+
+
+/* Profile header mock */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.profile-pic {
+    width: 42px;
+    height: 42px;
+    border-radius: 70%;
+    background: #d8d8d8; /* Placeholder avatar color */
+}
+
+.profile-info {
+    line-height: 1.2;
+}
+
+.name {
+    font-weight: 600;
+    color: #111;
+    font-size: 0.95rem;
+}
+
+.subtitle-info {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+
